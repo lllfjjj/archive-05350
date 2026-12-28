@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>轨迹复验 · 归档到一半，点了撤销</title>
+  <link rel="stylesheet" href="checks.css">
+  <script defer src="expected.js"></script>
+  <script defer src="suite.js"></script>
+  <script defer src="checks.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="mast">
+        <span class="label"><svg viewBox="0 0 30 24" width="30" height="24" aria-hidden="true">
+          <path d="M1 3h10l3 4h15v14H1Z" fill="#ffc166"/>
+          <path d="M5 12h10m-4-4 4 4-4 4" fill="none" stroke="#152b3e" stroke-width="2"/>
+        </svg>归档到一半，点了撤销</span>
+        <a href="../web/index.html">返回作品 <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero">
+        <div><p class="eyebrow">05350 &nbsp;/&nbsp; 离线验收</p>
+        <h1>轨迹复验</h1>
+        <p>对照六张设计稿，检查反向运动、重复指令和文件计数。</p></div>
+        <button id="runAll" disabled>运行全部检查 <span aria-hidden="true">→</span></button>
+      </div>
+      <div id="summary" data-state="loading" role="status">正在连接本机作品…</div>
+      <progress id="progress" value="0" max="74" aria-label="已完成的检查数"></progress>
+      <div class="counters">
+        <div><span>设计帧</span><strong id="frameScore">— / 6</strong></div>
+        <div><span>状态与交互</span><strong id="behaviorScore">— / 5</strong></div>
+        <div><span>中断轨迹</span><strong id="interruptScore">— / 63</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <div class="title"><h2>逐帧对照</h2><small>480 × 200 设计像素</small></div>
+      <div id="times" aria-label="选择参考时刻" role="group"></div>
+      <div class="pair">
+        <figure>
+          <figcaption>输入 · 静态设计稿</figcaption>
+          <img id="sheet" src="../inputs/frames/000.svg" alt="0 毫秒参考帧" width="480" height="200">
+          <p id="target" class="mono"></p>
+        </figure>
+        <figure>
+          <figcaption>实测 · 作品渲染</figcaption>
+          <iframe id="work" title="手动时钟驱动的实测画板"></iframe>
+          <p id="actual" class="mono"></p>
+        </figure>
+      </div>
+      <p class="note">数值依次为左、上、宽、高、不透明度与文件数。几何误差上限为 1 个设计像素，不透明度误差上限为 0.01。请另外目视比对画面层次、折角及残影。</p>
+      <div class="scroll" tabindex="0" aria-label="六帧测量记录">
+        <table>
+          <thead><tr><th>时间 / ms</th><th>左</th><th>上</th><th>宽</th><th>高</th><th>不透明度</th><th>计数</th><th>结果</th></tr></thead>
+          <tbody id="frameRows"><tr><td colspan="8" class="empty">运行后显示六帧实测值</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <section>
+      <div class="title"><h2>状态与交互</h2><small>重复操作与边界条件</small></div>
+      <ul id="behaviorRows"></ul>
+      <div id="errors" hidden></div>
+    </section>
+    <section>
+      <div class="title"><h2>中断轨迹</h2><small>10 至 630 ms，每 10 ms 一次</small></div>
+      <p class="note">每次从 7 个文件出发，归档至指定时刻后立即撤销。表中“跳变”为切换瞬间左、上、宽、高的最大绝对变化。归位时钟应为 0，计数应为 7。瞬间跳变另按 0.05 个设计像素、0.001 不透明度的上限检查。</p>
+      <div class="scroll tall" tabindex="0" aria-label="中断样本逐条测量记录">
+        <table>
+          <thead><tr><th>中断 / ms</th><th>左</th><th>上</th><th>不透明度</th><th>跳变 / px</th><th>不透明度差</th><th>归位 / ms</th><th>计数</th><th>结果</th></tr></thead>
+          <tbody id="interruptRows"><tr><td colspan="9" class="empty">运行后显示 63 条轨迹</td></tr></tbody>
+        </table>
+      </div>
+      <p class="note" id="peaks">测量使用手动时钟，不含系统定时误差。实际播放和不同视口另由浏览器回归脚本检查。</p>
+    </section>
+    <footer><span>本机复验 · 无需联网</span><a href="testing.md">运行与排错说明 ↗</a></footer>
+  </main>
+</body>
+</html>

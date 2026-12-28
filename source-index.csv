@@ -1,0 +1,82 @@
+﻿path,group,source,rights
+.gitattributes,E,本目录的发布与校验信息,RIGHTS.md
+README.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+RIGHTS.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+SHA256SUMS,E,本目录的发布与校验信息,RIGHTS.md
+SOURCES.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+brief.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+inputs/README.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+inputs/card.svg,B,按本题分镜编写的矢量图层,RIGHTS.md
+inputs/desk-7.svg,B,按本题分镜编写的矢量图层,RIGHTS.md
+inputs/desk-8.svg,B,按本题分镜编写的矢量图层,RIGHTS.md
+inputs/frames/000.svg,B,按 keyframes.csv 的 000 ms 标注组合本题纸卡和底图,RIGHTS.md
+inputs/frames/160.svg,B,按 keyframes.csv 的 160 ms 标注组合本题纸卡和底图,RIGHTS.md
+inputs/frames/320.svg,B,按 keyframes.csv 的 320 ms 标注组合本题纸卡和底图,RIGHTS.md
+inputs/frames/480.svg,B,按 keyframes.csv 的 480 ms 标注组合本题纸卡和底图,RIGHTS.md
+inputs/frames/560.svg,B,按 keyframes.csv 的 560 ms 标注组合本题纸卡和底图,RIGHTS.md
+inputs/frames/640.svg,B,按 keyframes.csv 的 640 ms 标注组合本题纸卡和底图,RIGHTS.md
+inputs/keyframes.csv,B,依据投标试作六个姿态，增加正向库存,RIGHTS.md
+review/checks.css,C,本题离线检查与复验工具,RIGHTS.md
+review/checks.html,C,本题离线检查与复验工具,RIGHTS.md
+review/checks.js,C,本题离线检查与复验工具,RIGHTS.md
+review/compare.cjs,C,本题离线检查与复验工具,RIGHTS.md
+review/evidence/README.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+review/evidence/chrome/compare.txt,D,Chrome 离线参考稿与实测画面对照，compare.cjs,RIGHTS.md
+review/evidence/chrome/comparison/desktop.png,D,Chrome 离线参考稿与实测画面对照，compare.cjs,RIGHTS.md
+review/evidence/chrome/comparison/mobile.png,D,Chrome 离线参考稿与实测画面对照，compare.cjs,RIGHTS.md
+review/evidence/chrome/desktop-000.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-160.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-320.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-480.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-560.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-640.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-interruptions.csv,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-page.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/desktop-results.json,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-000.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-160.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-320.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-480.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-560.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-640.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-interruptions.csv,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-page.png,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/mobile-results.json,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/chrome/run.txt,D,Chrome 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/compare.txt,D,Edge 离线参考稿与实测画面对照，compare.cjs,RIGHTS.md
+review/evidence/edge/comparison/desktop.png,D,Edge 离线参考稿与实测画面对照，compare.cjs,RIGHTS.md
+review/evidence/edge/comparison/mobile.png,D,Edge 离线参考稿与实测画面对照，compare.cjs,RIGHTS.md
+review/evidence/edge/desktop-000.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-160.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-320.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-480.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-560.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-640.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-interruptions.csv,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-page.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/desktop-results.json,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-000.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-160.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-320.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-480.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-560.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-640.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-interruptions.csv,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-page.png,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/mobile-results.json,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/evidence/edge/run.txt,D,Edge 离线网页测试与截图，run.cjs,RIGHTS.md
+review/expected.js,C,按计时表和三段插值独立计算,RIGHTS.md
+review/origin/filing-proof.cjs,B,本题投标时的状态试作代码,RIGHTS.md
+review/origin/filing-proof.json,B,本题投标时的状态试作输出,RIGHTS.md
+review/rubric.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+review/run.cjs,C,本题离线检查与复验工具,RIGHTS.md
+review/suite.js,C,本题离线检查与复验工具,RIGHTS.md
+review/testing.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+review/verify.cjs,C,本题离线检查与复验工具,RIGHTS.md
+source-index.csv,E,本目录的发布与校验信息,RIGHTS.md
+web/README.md,A,按本题交互要求、设计和实测资料编写,RIGHTS.md
+web/coast.svg,B,按本题分镜编写的矢量图层,RIGHTS.md
+web/desk.css,C,根据本题独立设计输入编写的参考成品,RIGHTS.md
+web/index.html,C,根据本题独立设计输入编写的参考成品,RIGHTS.md
+web/mark.svg,B,按本题分镜编写的矢量图层,RIGHTS.md
+web/motion.js,C,根据本题独立设计输入编写的参考成品,RIGHTS.md

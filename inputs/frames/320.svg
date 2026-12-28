@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-labelledby="desk-name">
+  <title id="desk-name">归档 · 320 ms · 左 192，上 42，宽 140，高 35，不透明度 1，归档 7 份</title>
+  <defs>
+    <linearGradient id="desk-felt" x2=".25" y2="1">
+      <stop stop-color="#1a394d"/>
+      <stop offset=".55" stop-color="#132e42"/>
+      <stop offset="1" stop-color="#102639"/>
+    </linearGradient>
+    <linearGradient id="desk-face" x2=".1" y2="1">
+      <stop stop-color="#ffcd84"/>
+      <stop offset=".42" stop-color="#ffb568"/>
+      <stop offset="1" stop-color="#f49249"/>
+    </linearGradient>
+    <linearGradient id="desk-post" x2="0" y2="1">
+      <stop stop-color="#fab467"/>
+      <stop offset="1" stop-color="#b65b30"/>
+    </linearGradient>
+    <linearGradient id="desk-lip" x2="0" y2="1">
+      <stop stop-color="#ffdba2"/>
+      <stop offset="1" stop-color="#ffaf62"/>
+    </linearGradient>
+    <pattern id="desk-grid" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".65" fill="#90cbd0" opacity=".21"/>
+    </pattern>
+    <pattern id="desk-paper" width="19" height="13" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#fff7e8" stroke-linecap="round" stroke-width=".6" opacity=".09" d="M1 3h1M4 1h.3M12 3h.1M17 1h.4M7 4h.6M14 7h1M2 11h.2M9 9h.3M18 10h.1M12 12h.9M2 7h.6M5 9h.3"/>
+      <path fill="none" stroke="#000f1b" stroke-linecap="round" stroke-width=".8" opacity=".12" d="M6 7h.6M10 1h.2M4 5h.2M16 5h.3M8 12h.5M15 10h1M3 12h.7"/>
+    </pattern>
+    <path id="desk-surf" fill="none" d="M-42 24Q-10 38 25 19T97 7T173 -2Q188 -11 224 -12"/>
+    <path id="desk-cross" fill="none" stroke-linecap="round" d="M-3 0H3M0 -3V3"/>
+    <path id="desk-seven" fill="none" d="M395 108.5H405.5L398 125"/>
+    <path id="desk-eight" fill="none" d="M400.3 116.5C394.1 116.5 393.9 108.2 400.3 108.2C406.7 108.2 406.5 116.5 400.3 116.5C393.2 116.5 393.2 125.5 400.3 125.5C407.4 125.5 407.4 116.5 400.3 116.5Z"/>
+  </defs>
+  <g id="desk-surface">
+    <rect width="480" height="200" fill="url(#desk-felt)"/>
+    <rect width="480" height="200" fill="url(#desk-grid)"/>
+    <g stroke="#91cad2" stroke-width=".8" opacity=".16">
+      <use href="#desk-surf" y="-16"/><use href="#desk-surf" y="-10"/>
+      <use href="#desk-surf" y="-4"/><use href="#desk-surf" y="2"/>
+      <g transform="translate(480 200) rotate(180)">
+        <use href="#desk-surf" y="-16"/><use href="#desk-surf" y="-10"/>
+        <use href="#desk-surf" y="-4"/><use href="#desk-surf" y="2"/>
+      </g>
+    </g>
+    <rect width="480" height="200" fill="url(#desk-paper)"/>
+    <g stroke="#77a2b4" stroke-width="1" opacity=".65">
+      <use href="#desk-cross" x="457.5" y="20.5"/>
+      <use href="#desk-cross" x="23.5" y="178.5"/>
+      <use href="#desk-cross" x="264.5" y="178.5"/>
+    </g>
+  </g>
+  <g id="inbox-dock">
+    <g fill="none" stroke="#87e2c3" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24.5 45.5L28 39.5H37L40.5 45.5V51H24.5Z"/>
+      <path d="M24.5 45.5H30C30 48.5 35 48.5 35 45.5H40.5"/>
+    </g>
+    <text x="49" y="50" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" fill="#c4e8e6" letter-spacing="1">收件区</text>
+    <path stroke="#6c899a" stroke-width=".8" opacity=".55" d="M103 45.5H255"/>
+    <circle cx="260.5" cy="45.5" r="2.2" fill="#87e2c3"/>
+    <rect x="17" y="65" width="254" height="74" rx="15" fill="#071c2c" opacity=".48"/>
+    <rect x="17.5" y="65.5" width="253" height="73" rx="14.5" fill="none" stroke="#64949d" stroke-width="1" stroke-dasharray="4 4"/>
+    <g stroke="#577d8c" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="1.7" d="M128 102V111Q128 114 131 114H157Q160 114 160 111V102M129 103H138Q139 108 144 108Q149 108 150 103H159"/>
+      <path stroke-width="1.7" d="M144 90V101M139 96L144 101L149 96"/>
+    </g>
+    <path fill="none" stroke="#87e2c3" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round" d="M289 95L296 102L289 109M301 95L308 102L301 109"/>
+  </g>
+  <g id="archive-tray">
+    <ellipse cx="392" cy="151" rx="72" ry="10" fill="#06131f" opacity=".28"/>
+    <path fill="#06131f" opacity=".62" d="M335 143H449V150Q449 155 444 155H340Q335 155 335 150Z"/>
+    <path fill="#88462c" d="M329 97L341 47Q342 38 351 38H433Q442 38 443 47L455 97V139Q455 150 444 150H340Q329 150 329 139Z"/>
+    <path fill="url(#desk-post)" d="M327 92L340 43Q342 35 350 35H434Q442 35 444 43L457 92V137Q457 146 448 146H336Q327 146 327 137Z"/>
+    <path fill="none" stroke="#ffe1a3" stroke-width="1.4" d="M341 42Q343 35.8 350 35.8H434Q441 35.8 443 42"/>
+    <rect x="352" y="36.5" width="80" height="6.5" rx="3.25" fill="#7b402f"/>
+    <rect x="354" y="37.5" width="76" height="3.5" rx="1.75" fill="#281f29"/>
+    <path fill="#8d4631" d="M330 95L342 50Q343 46 348 46H436Q441 46 442 50L454 95Z"/>
+    <g id="tray-folders">
+      <path fill="#356b71" d="M344 99V52Q344 46 350 46H379L384 51H434Q440 51 440 57V99Z"/>
+      <path fill="#87e2c3" d="M344 94V51Q344 45 350 45H379L384 50H434Q440 50 440 56V94Z"/>
+      <path fill="none" stroke="#d7f9e6" stroke-width="1.2" d="M345 52Q345 45.8 350 45.8H378L383 50.8H434"/>
+      <path fill="#388181" d="M346 70V59Q346 55 350 55H431Q436 55 436 60V70Z"/>
+      <path fill="#d0d3be" d="M340 98V64Q340 59 345 59H411L416 54H438Q443 54 443 59V98Z"/>
+      <path fill="#fff7e8" d="M340 97V62Q340 57 345 57H411L416 52H438Q443 52 443 57V97Z"/>
+      <path fill="none" stroke="#bac9c7" stroke-width="1.6" stroke-linecap="round" d="M350 63H383M389 63H404"/>
+      <path fill="#e28649" d="M337 103V75Q337 69 343 69H365L371 75H440Q447 75 447 81V103Z"/>
+      <path fill="#ffce82" d="M337 99V73Q337 67 343 67H365L371 73H440Q447 73 447 79V99Z"/>
+      <path fill="#bb6338" d="M338 88H449V102H338Z"/>
+    </g>
+    <path fill="#d47539" d="M327 89H457V136Q457 148 445 148H339Q327 148 327 136Z"/>
+    <path fill="url(#desk-face)" d="M327 89Q327 82 334 82H368L375 89H409L416 82H450Q457 82 457 89V136Q457 144 449 144H335Q327 144 327 136Z"/>
+    <path fill="none" stroke="url(#desk-lip)" stroke-width="3" stroke-linejoin="round" d="M328.5 93V89Q328.5 83.5 334 83.5H367L374 90.5H410L417 83.5H450Q455.5 83.5 455.5 89V93"/>
+    <rect x="328" y="95" width="128" height="46" rx="5" fill="url(#desk-paper)" opacity=".8"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#cd7138" stroke-width="1.6" d="M339 106V130M345 106V130M439 106V130M445 106V130"/>
+      <path stroke="#ffd598" stroke-width="1.6" d="M341 106V130M347 106V130M441 106V130M447 106V130"/>
+    </g>
+    <g id="counter">
+      <rect x="355" y="99" width="74" height="38" rx="7" fill="#ffe2a2" opacity=".85"/>
+      <rect x="355" y="98" width="74" height="37" rx="7" fill="#b85d34"/>
+      <rect x="357" y="100" width="70" height="33" rx="5.5" fill="#102639"/>
+      <g fill="#92a6a8">
+        <circle cx="364" cy="116.5" r="1.6"/><circle cx="420" cy="116.5" r="1.6"/>
+      </g>
+      <g fill="none" stroke="#a0eed2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="378.5" y="108.3" width="10.1" height="17" rx="5.05"/>
+        <use href="#desk-seven"/>
+      </g>
+    </g>
+    <text x="392" y="177" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="13" font-weight="700" text-anchor="middle" fill="#fee5bd" letter-spacing="1.2">归档盒</text>
+  </g>
+  <svg id="reference-card" x="192" y="42" width="140" height="35" viewBox="0 0 240 60" opacity="1" aria-labelledby="card-name">
+    <title id="card-name">海岸观察记录.pdf，2.4 MB，模拟文件</title>
+    <defs>
+      <linearGradient id="card-stock" x2=".9" y2="1">
+        <stop stop-color="#fffdf5"/>
+        <stop offset=".7" stop-color="#fff7e8"/>
+        <stop offset="1" stop-color="#f7e9d2"/>
+      </linearGradient>
+      <linearGradient id="card-ear" x2=".9" y2=".8">
+        <stop stop-color="#ffdc9c"/>
+        <stop offset="1" stop-color="#ffac5d"/>
+      </linearGradient>
+      <clipPath id="card-photo">
+        <rect x="11" y="9" width="42" height="40" rx="6"/>
+      </clipPath>
+    </defs>
+    <g id="card-paper">
+      <path fill="#d6c8af" d="M10 3H220L240 21V50Q240 60 230 60H10Q0 60 0 50V13Q0 3 10 3Z"/>
+      <path fill="url(#card-stock)" d="M10 0H220L240 20V47Q240 57 230 57H10Q0 57 0 47V10Q0 0 10 0Z"/>
+      <path fill="#8f6134" opacity=".15" d="M217 1L240 20V27L221 23Q217 22 217 18Z"/>
+      <path fill="url(#card-ear)" d="M220 0L240 20H225Q220 20 220 15Z"/>
+    </g>
+    <g id="card-coast" clip-path="url(#card-photo)">
+      <rect x="11" y="9" width="42" height="40" fill="#16445a"/>
+      <circle cx="37.5" cy="22" r="7.2" fill="#ffb568"/>
+      <path fill="#f2f0d7" d="M8 29L19 22L24 25L29 23L40 32H8Z"/>
+      <path fill="#3c9293" d="M8 28Q17 24 27 29T48 28L56 25V50H8Z"/>
+      <path fill="#87e2c3" d="M8 35Q17 36 27 32T46 32L56 37V50H8Z"/>
+      <path fill="#17435a" d="M8 36Q17 34 29 38T56 33V52H8Z"/>
+      <path fill="none" stroke="#d1f5dd" stroke-width="1.5" stroke-linecap="round" d="M15 41Q20 39 26 41T37 43M43 42L48 40"/>
+      <path fill="none" stroke="#fff7e8" stroke-linecap="round" stroke-width="1.2" d="M18 16Q20 16 21.5 18Q23 16 25 16"/>
+    </g>
+    <text x="65" y="27" fill="#102639" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="700">海岸观察记录.pdf</text>
+    <g fill="#516777" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing=".4">
+      <text x="65" y="43">PDF</text>
+      <path d="M95 35L92 43" stroke="#8fa19f" stroke-width="1.15"/>
+      <text x="103" y="43">2.4 MB</text>
+    </g>
+  </svg>
+</svg>

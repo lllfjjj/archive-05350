@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="60" viewBox="0 0 240 60" role="img" aria-labelledby="card-name">
+  <title id="card-name">海岸观察记录.pdf，2.4 MB，模拟文件</title>
+  <defs>
+    <linearGradient id="card-stock" x2=".9" y2="1">
+      <stop stop-color="#fffdf5"/>
+      <stop offset=".7" stop-color="#fff7e8"/>
+      <stop offset="1" stop-color="#f7e9d2"/>
+    </linearGradient>
+    <linearGradient id="card-ear" x2=".9" y2=".8">
+      <stop stop-color="#ffdc9c"/>
+      <stop offset="1" stop-color="#ffac5d"/>
+    </linearGradient>
+    <clipPath id="card-photo">
+      <rect x="11" y="9" width="42" height="40" rx="6"/>
+    </clipPath>
+  </defs>
+  <g id="card-paper">
+    <path fill="#d6c8af" d="M10 3H220L240 21V50Q240 60 230 60H10Q0 60 0 50V13Q0 3 10 3Z"/>
+    <path fill="url(#card-stock)" d="M10 0H220L240 20V47Q240 57 230 57H10Q0 57 0 47V10Q0 0 10 0Z"/>
+    <path fill="#8f6134" opacity=".15" d="M217 1L240 20V27L221 23Q217 22 217 18Z"/>
+    <path fill="url(#card-ear)" d="M220 0L240 20H225Q220 20 220 15Z"/>
+  </g>
+  <g id="card-coast" clip-path="url(#card-photo)">
+    <rect x="11" y="9" width="42" height="40" fill="#16445a"/>
+    <circle cx="37.5" cy="22" r="7.2" fill="#ffb568"/>
+    <path fill="#f2f0d7" d="M8 29L19 22L24 25L29 23L40 32H8Z"/>
+    <path fill="#3c9293" d="M8 28Q17 24 27 29T48 28L56 25V50H8Z"/>
+    <path fill="#87e2c3" d="M8 35Q17 36 27 32T46 32L56 37V50H8Z"/>
+    <path fill="#17435a" d="M8 36Q17 34 29 38T56 33V52H8Z"/>
+    <path fill="none" stroke="#d1f5dd" stroke-width="1.5" stroke-linecap="round" d="M15 41Q20 39 26 41T37 43M43 42L48 40"/>
+    <path fill="none" stroke="#fff7e8" stroke-linecap="round" stroke-width="1.2" d="M18 16Q20 16 21.5 18Q23 16 25 16"/>
+  </g>
+  <text x="65" y="27" fill="#102639" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif" font-size="15.5" font-weight="700">海岸观察记录.pdf</text>
+  <g fill="#516777" font-family="Consolas,'Courier New',monospace" font-size="11" font-weight="700" letter-spacing=".4">
+    <text x="65" y="43">PDF</text>
+    <path d="M95 35L92 43" stroke="#8fa19f" stroke-width="1.15"/>
+    <text x="103" y="43">2.4 MB</text>
+  </g>
+</svg>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>归档到一半，点了撤销 · 潮汐档案</title>
+  <link rel="stylesheet" href="desk.css">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <script defer src="motion.js"></script>
+</head>
+<body>
+  <svg class="symbols" width="0" height="0" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="M4.5 9v10a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5V9M3 4h18v5H3zM10 13h4"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="m8 5-5 5 5 5M4 10h9a7 7 0 0 1 7 7v2"/></symbol>
+      <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 10a8.2 8.2 0 1 1 1.3 7M4 4v6h6"/></symbol>
+      <symbol id="i-key" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="2.5"/><path d="M5.5 9h.15M9.7 9h.15M14 9h.15M18.3 9h.15M5.5 12h.15M9.7 12h.15M14 12h.15M18.3 12h.15M8.5 15h7"/></symbol>
+      <symbol id="i-demo" viewBox="0 0 24 24"><path d="M3 12h13a4 4 0 1 0 0-8h-1M8 7l-5 5 5 5M16 20h-1M20 18l-.5.5M21 14h-.1"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 5q0-2 1.8-1l12 7q1.8 1 0 2l-12 7Q6 21 6 19Z"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="3.8" d="M8 5v14M16 5v14"/></symbol>
+      <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M10 10v10"/></symbol>
+    </defs>
+  </svg>
+  <header><div class="wrap top">
+    <div class="brand"><img src="mark.svg" alt="" width="35" height="35">潮汐档案<span class="brand-en" lang="en">TIDE ARCHIVE</span></div>
+    <button id="guide" class="quiet"><svg class="icon"><use href="#i-key"/></svg>操作指南</button>
+  </div></header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <h1>归档到一半，点了撤销</h1>
+        <p>点击归档，再试着中途撤销。卡片会从当前位置沿原路返回。</p>
+      </div>
+      <img class="vista" aria-hidden="true" alt="" src="coast.svg">
+    </section>
+    <div class="workspace">
+      <section class="desk panel" aria-label="归档工作台">
+        <div id="stage" role="img" aria-label="海岸观察记录.pdf 文件卡片和归档盒">
+          <img id="desk7" class="backdrop" src="../inputs/desk-7.svg" draggable="false" alt="">
+          <img id="desk8" class="backdrop" src="../inputs/desk-8.svg" draggable="false" alt="" hidden>
+          <img id="card" draggable="false" alt="" src="../inputs/card.svg">
+        </div>
+        <div class="actionbar">
+          <button id="archive" class="primary"><svg class="icon"><use href="#i-box"/></svg>归档</button>
+          <button id="undo" class="secondary"><svg class="icon"><use href="#i-back"/></svg>撤销</button>
+          <button id="reset" class="quiet" title="重置到初始位置"><svg class="icon"><use href="#i-reset"/></svg><span>重置</span></button>
+          <div class="status" role="status"><span id="status">待归档</span><span class="divider"></span><span>已归档 <b id="count">7</b> 份</span></div>
+        </div>
+        <div class="transport">
+          <div class="timebar">
+            <button id="play" class="circle" aria-label="播放" title="播放"><svg class="icon"><use id="play-icon" href="#i-play"/></svg></button>
+            <div class="readout"><strong id="time">000</strong><span> / 640 ms</span></div>
+            <div class="rates" role="group" aria-label="播放速度">
+              <button data-rate="0.25" aria-pressed="false">0.25×</button><button data-rate="0.5" aria-pressed="false">0.5×</button><button data-rate="1" aria-pressed="true">1×</button>
+            </div>
+          </div>
+          <div class="track">
+            <input type="range" id="timeline" min="0" max="640" step="1" value="0" aria-label="定位动画时间，单位为毫秒">
+            <div class="ruler" aria-hidden="true"><span>0</span><span>160</span><span>320</span><span>480</span><span>640</span></div>
+          </div>
+        </div>
+      </section>
+      <aside class="panel inspector" aria-label="关键帧检查">
+        <div class="aside-title"><h2>关键帧</h2><span>点击定位</span></div>
+        <nav id="frames" aria-label="按时间选取参考帧"></nav>
+        <dl class="numbers">
+          <div><dt>位置 <span>X / Y</span></dt><dd id="position">24, 72</dd></div>
+          <div><dt>尺寸 <span>W × H</span></dt><dd id="size">240 × 60</dd></div>
+          <div><dt>不透明度</dt><dd id="alpha">100%</dd></div>
+        </dl>
+        <button id="demo" class="demo"><svg class="icon"><use href="#i-demo"/></svg>演示半程撤销</button>
+      </aside>
+    </div>
+    <footer><span>仅演示模拟文件，不会读写本机文档。</span>
+      <a href="../review/checks.html"><svg class="icon"><use href="#i-grid"/></svg>离线验收</a>
+    </footer>
+    <noscript>请使用已启用 JavaScript 的 Chrome 或 Edge 打开此页。</noscript>
+  </main>
+  <dialog id="help" aria-labelledby="help-title">
+    <div class="aside-title"><h2 id="help-title">操作指南</h2><button class="quiet" id="close" aria-label="关闭"><svg class="icon"><use href="#i-close"/></svg></button></div>
+    <p>用「0.25×」放慢动作，也可以直接选择 320 ms，再按撤销。重复点归档不会增加副本。</p>
+    <p>半程撤销从未入盒，计数保持 7。完整归档后再撤销，卡片回到起点才从 8 减至 7。拖动时间轴会按正向进度重新定位。</p>
+    <ul>
+      <li>归档 <kbd>A</kbd></li><li>撤销 <kbd>U</kbd></li><li>重置 <kbd>R</kbd></li>
+      <li>播放或暂停 <kbd>空格</kbd></li><li>时间轴微调 1 ms <kbd>← / →</kbd></li>
+    </ul>
+    <small>按 Tab 选择控件，再按空格操作。按 Esc 关闭此窗口。</small>
+  </dialog>
+</body>
+</html>
